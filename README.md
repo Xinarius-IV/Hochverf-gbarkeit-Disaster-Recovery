@@ -19,4 +19,4 @@
 
 ## Tageslogbuch
 * **Tag 1 (08.12.2026):**
-- Git Repository erstellt
+  Git Repository erstellt
