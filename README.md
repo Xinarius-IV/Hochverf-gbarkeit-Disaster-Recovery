@@ -18,5 +18,5 @@
 | AP 7: Abschlusspräsentation | Alle (Koord. Rolle 4) | | Offen | `07_Abschlusspraesentation.pdf` |
 
 ## Tageslogbuch
-* **Tag 1 (08.12.2026):**
-  Git Repository erstellt
+**Tag 1 (08.12.2026):**
+* Git Repository erstellt
