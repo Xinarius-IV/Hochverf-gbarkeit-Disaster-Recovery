@@ -9,8 +9,8 @@
 
 | Arbeitspaket | Hauptautor | Reviewer (4-Augen) | Status | Zieldatei |
 | :--- | :--- | :--- | :--- | :--- |
-| AP 1: Ist-Analyse & Nutzwertanalyse | Rolle 1 | Name | Zur Gegenprüfung | `01_Ist_Analyse_und_Variantenvergleich.md` |
-| AP 2: Zielarchitektur-Diagramm | Rolle 1 | Name | Zur Gegenprüfung | `02_Zielarchitektur.png` |
+| AP 1: Ist-Analyse & Nutzwertanalyse | Rolle 1 | Malte Schäfer | Zur Gegenprüfung | `01_Ist_Analyse_und_Variantenvergleich.md` |
+| AP 2: Zielarchitektur-Diagramm | Rolle 1 | Name | Malte Schäfer | `02_Zielarchitektur.png` |
 | AP 3: Replikation & Failover (RPO/RTO) | Rolle 2 | Name | Offen  | `03_Replikation_und_Failover.md` |
 | AP 4: Security, Backup & Monitoring | Rolle 3 | Name | Offen  | `04_Security_Backup_Monitoring.md` |
 | AP 5: TCO-Kalkulation (3 Jahre) | Rolle 4 | Name | Offen  | `05_Wirtschaftlichkeit_TCO.xlsx` |
