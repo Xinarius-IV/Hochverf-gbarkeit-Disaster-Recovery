@@ -9,8 +9,8 @@
 
 | Arbeitspaket | Hauptautor | Reviewer (4-Augen) | Status | Zieldatei |
 | :--- | :--- | :--- | :--- | :--- |
-| AP 1: Ist-Analyse & Nutzwertanalyse | Rolle 1 | Name | Offen  | `01_Ist_Analyse_und_Variantenvergleich.md` |
-| AP 2: Zielarchitektur-Diagramm | Rolle 1 | Name | Offen  | `02_Zielarchitektur.png` |
+| AP 1: Ist-Analyse & Nutzwertanalyse | Rolle 1 | Malte Schäfer | Geprüft | `01_Ist_Analyse_und_Variantenvergleich.md` |
+| AP 2: Zielarchitektur-Diagramm | Rolle 1 | Malte Schäfer | Geprüft | `02_Zielarchitektur.png` |
 | AP 3: Replikation & Failover (RPO/RTO) | Rolle 2 | Name | Offen  | `03_Replikation_und_Failover.md` |
 | AP 4: Security, Backup & Monitoring | Rolle 3 | Name | Offen  | `04_Security_Backup_Monitoring.md` |
 | AP 5: TCO-Kalkulation (3 Jahre) | Rolle 4 | Name | Offen  | `05_Wirtschaftlichkeit_TCO.xlsx` |
@@ -27,3 +27,4 @@
 * Netzwerkanalyse
 
 **Tag 2 (09.12.2026):**
+* **Linus (Rolle 1)** – AP 1 und AP 2 zur Gegenprüfung bereitgestellt. Ist-Analyse, Variantenvergleich und Nutzwertanalyse fertiggestellt. Zielarchitektur und Ausfallszenarien um Notfallzugänge, VPN-Umschaltung, Anwendungsfreigabe, Daten außerhalb von PostgreSQL und den aktualisierten Budgetrahmen ergänzt.
